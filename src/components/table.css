@@ -1,0 +1,46 @@
+.table-section {
+    padding: 30px 50px;
+    width: 800px;
+
+}
+.table {
+    
+    /* display: flex;
+    gap: 20px;
+    flex-wrap: wrap; */
+    /* box-shadow: 3px 3px 3px black; */
+}
+.table-data {
+    width: 800px;
+    height: 200px;
+    background: white;
+    padding:10px 10px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    gap: 30px;
+}
+.table-heading {
+    font-size: 17px;
+    font-weight: 600;
+   text-rendering: auto;
+}
+.table-title {
+    font-size: 15px;
+    font-weight: 300px;
+    color: #222222;
+    margin-top: 10px;
+}
+.table-date {
+    font-size: 15px;
+    color : #777777;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.table-img img {
+    height: 70px;
+    width: 70px;
+    /* margin-top: 10px; */
+    border-radius: 50%;
+}

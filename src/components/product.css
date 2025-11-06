@@ -1,0 +1,41 @@
+.card-section {
+    padding: 30px 50px;
+    width: 800px;
+
+}
+.card {
+    
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    /* box-shadow: 3px 3px 3px black; */
+}
+.card-data {
+    width: 300px;
+    height: 340px;
+    background: white;
+    padding:15px 10px;
+    border-radius: 5px;
+}
+.card-heading {
+    font-size: 17px;
+    font-weight: 600;
+   text-rendering: auto;
+}
+.card-title {
+    font-size: 15px;
+    font-weight: 300px;
+    color: #222222;
+    margin-top: 10px;
+}
+.card-date {
+    font-size: 15px;
+    color : #777777;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.card-img img {
+    height: 90px;
+    width: 100%;
+    margin-top: 10px;
+}

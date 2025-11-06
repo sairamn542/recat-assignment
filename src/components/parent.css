@@ -1,0 +1,20 @@
+.parent-nav {
+    display: flex;
+    gap: 20px;
+    width: 1200px;
+    overflow: hidden;
+    background-color: rgb(210, 223, 234);
+   
+}
+
+.left-sidebar {
+    background-color: whitesmoke;
+    height: 200px;
+    box-shadow: 0px 3px 4px rgb(118, 114, 114);
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     margin-top: 10%;
+    margin-left: 50px;
+}
